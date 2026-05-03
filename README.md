@@ -2,8 +2,6 @@
 
 A production-grade **Streamlit** chat application that connects to **multiple MCP servers** (remote HTTP/SSE + local stdio) simultaneously using `langchain-mcp-adapters`.
 
-Built as a clean, extensible upgrade from the [campusx-official/mcp-client](https://github.com/campusx-official/mcp-client) tutorial repo.
-
 ---
 
 ## ✨ What's new vs the basic version
@@ -60,7 +58,7 @@ mcp-client-pro/
 ### 1. Clone & install
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/mcp-client-pro.git
+git clone https://github.com/avinash1041/mcp-client-pro.git
 cd mcp-client-pro
 
 python -m venv .venv
